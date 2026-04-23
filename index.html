@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Marry Me?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #ffe6e6;
+    }
+
+    .popup {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      position: relative;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    #yesBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #f44336;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+<div class="popup">
+  <h2>Will you marry me? 💍</h2>
+  <button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+  <button id="noBtn">No 😢</button>
+</div>
+
+<script>
+  const noBtn = document.getElementById("noBtn");
+
+  noBtn.addEventListener("mouseover", function() {
+    const i = Math.floor(Math.random() * window.innerWidth - 100);
+    const j = Math.floor(Math.random() * window.innerHeight - 50);
+
+    noBtn.style.position = "fixed";
+    noBtn.style.left = i + "px";
+    noBtn.style.top = j + "px";
+  });
+
+  function yesClicked() {
+    alert("Yay! I knew it! ❤️");
+  }
+</script>
+
+</body>
+</html>
